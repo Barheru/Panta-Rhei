@@ -7449,3 +7449,9 @@ Entries:
       message: Rainbow iscream will now have a taste.
   id: 919
   time: '2026-11-27T23:16:27.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Tweak
+      message: Changed "Nuclear Scientist" pda and title to "Reactor Operator" instead.
+  id: 920
+  time: '2026-11-30T06:31:53.0000000+00:00'
