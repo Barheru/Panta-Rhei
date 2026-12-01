@@ -29,3 +29,7 @@
 - type: lobbyBackground
   id: ProximitySuffering
   background: /Textures/_Euphoria/LobbyScreens/ProximitySuffering.png
+  
+- type: lobbyBackground
+  id: somethingisdifferent
+  background: /Textures/_Euphoria/LobbyScreens/somethingisdifferent.png
