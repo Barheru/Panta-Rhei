@@ -7479,3 +7479,11 @@ Entries:
         loadout.
   id: 923
   time: '2026-12-01T08:05:58.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Add
+      message: >-
+        Added 4 new traits to represent bionic augmentations to unarmed attacks:
+        Plasteel Claws/Talons/Knuckles, and Crushing jaws.
+  id: 924
+  time: '2026-12-01T08:07:17.0000000+00:00'
