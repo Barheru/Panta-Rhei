@@ -1,26 +1,26 @@
-﻿- type: lobbyBackground
-  id: MedbayMadness
-  background: /Textures/LobbyScreens/MedbayMadness.webp
+#﻿- type: lobbyBackground
+#  id: MedbayMadness
+#  background: /Textures/LobbyScreens/MedbayMadness.webp
 
 #- type: lobbyBackground
 #  id: Revenant
 #  background: /Textures/LobbyScreens/revenant.webp
 
-- type: lobbyBackground
-  id: Oracle
-  background: /Textures/LobbyScreens/oracle.webp
+#- type: lobbyBackground
+#  id: Oracle
+#  background: /Textures/LobbyScreens/oracle.webp
 
-- type: lobbyBackground
-  id: aBadShift
-  background: /Textures/LobbyScreens/aBadShift.webp
+#- type: lobbyBackground
+#  id: aBadShift
+#  background: /Textures/LobbyScreens/aBadShift.webp
 
-- type: lobbyBackground
-  id: Bar
-  background: /Textures/LobbyScreens/Bar.webp
+#- type: lobbyBackground
+#  id: Bar
+#  background: /Textures/LobbyScreens/Bar.webp
 
-- type: lobbyBackground
-  id: CodeDeltaGamma
-  background: /Textures/LobbyScreens/CodeDeltaGamma.webp
+#- type: lobbyBackground
+#  id: CodeDeltaGamma
+#  background: /Textures/LobbyScreens/CodeDeltaGamma.webp
 
 #- type: lobbyBackground
 #  id: CupOfVelta
@@ -38,29 +38,29 @@
 #  id: TechnologicalProgress
 #  background: /Textures/LobbyScreens/DeltaV__Technological_Progress_by_threlo.webp
 
-- type: lobbyBackground
-  id: OperatorPlush
-  background: /Textures/LobbyScreens/OperatorPlush.webp
+#- type: lobbyBackground
+#  id: OperatorPlush
+#  background: /Textures/LobbyScreens/OperatorPlush.webp
 
-- type: lobbyBackground
-  id: breakingspace
-  background: /Textures/LobbyScreens/breakingspace.webp
+#- type: lobbyBackground
+#  id: breakingspace
+#  background: /Textures/LobbyScreens/breakingspace.webp
 
-- type: lobbyBackground
-  id: StationCrewBoard
-  background: /Textures/LobbyScreens/station-crew-board.webp
+#- type: lobbyBackground
+#  id: StationCrewBoard
+#  background: /Textures/LobbyScreens/station-crew-board.webp
 
-- type: lobbyBackground
-  id: CorporateRats
-  background: /Textures/LobbyScreens/Corporate_Rats.webp
+#- type: lobbyBackground
+#  id: CorporateRats
+#  background: /Textures/LobbyScreens/Corporate_Rats.webp
 
-- type: lobbyBackground
-  id: SecurityCamera
-  background: /Textures/LobbyScreens/DeltaVContestWinner.webp
+#- type: lobbyBackground
+#  id: SecurityCamera
+#  background: /Textures/LobbyScreens/DeltaVContestWinner.webp
 
-- type: lobbyBackground
-  id: LineToHOP
-  background: /Textures/LobbyScreens/Line_to_HOP.webp
+#- type: lobbyBackground
+#  id: LineToHOP
+#  background: /Textures/LobbyScreens/Line_to_HOP.webp
 
 #- type: lobbyBackground
 #  id: WindowtotheEnd
@@ -71,20 +71,20 @@
 #  background: /Textures/LobbyScreens/CRUELTY_STATION.webp
 
 # Floof start - Congrats to the winners!
-- type: lobbyBackground
-  id: HellShift
-  background: /Textures/_Floof/LobbyScreens/hellshift.png
+#- type: lobbyBackground
+#  id: HellShift
+#  background: /Textures/_Floof/LobbyScreens/hellshift.png
 
-- type: lobbyBackground
-  id: MaintsBar
-  background: /Textures/_Floof/LobbyScreens/The_Maints_Bar.png
+#- type: lobbyBackground
+#  id: MaintsBar
+#  background: /Textures/_Floof/LobbyScreens/The_Maints_Bar.png
 
-- type: lobbyBackground
-  id: NukeClub
-  background: /Textures/_Floof/LobbyScreens/nuke_club.png
+#- type: lobbyBackground
+#  id: NukeClub
+#  background: /Textures/_Floof/LobbyScreens/nuke_club.png
 # Floof - End
 
 # Euphoria - Start
-- type: lobbyBackground
-  id: DrGibbPinup
-  background: /Textures/_Euphoria/LobbyScreens/DrGibbPinup.png
+#- type: lobbyBackground
+#  id: DrGibbPinup
+#  background: /Textures/_Euphoria/LobbyScreens/DrGibbPinup.png
