@@ -7467,3 +7467,15 @@ Entries:
       message: Added Anime Eyes marking.
   id: 922
   time: '2026-12-01T08:03:59.0000000+00:00'
+- author: ASaltySeabass
+  changes:
+    - type: Add
+      message: >-
+        Security technicians can now select a gas mask and any sidearm, just
+        like the rest of the department.
+    - type: Tweak
+      message: >-
+        Corpsmen and Security Technicians can now select utility items in the
+        loadout.
+  id: 923
+  time: '2026-12-01T08:05:58.0000000+00:00'
