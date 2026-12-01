@@ -7487,3 +7487,9 @@ Entries:
         Plasteel Claws/Talons/Knuckles, and Crushing jaws.
   id: 924
   time: '2026-12-01T08:07:17.0000000+00:00'
+- author: JaDiDo
+  changes:
+    - type: Tweak
+      message: 'various job QOL improvements on voyager '
+  id: 925
+  time: '2026-12-01T08:08:16.0000000+00:00'
