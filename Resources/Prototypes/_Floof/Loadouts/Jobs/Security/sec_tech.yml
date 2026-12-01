@@ -26,3 +26,8 @@
   id: ClothingBeltCombatUtilityFilled
   equipment:
     belt: ClothingBeltCombatUtilityFilled
+
+- type: loadout
+  id: ClothingHeadHelmetSecTech
+  equipment:
+    head: ClothingHeadHelmetSecTech
