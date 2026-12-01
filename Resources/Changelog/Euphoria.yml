@@ -7455,3 +7455,9 @@ Entries:
       message: Changed "Nuclear Scientist" pda and title to "Reactor Operator" instead.
   id: 920
   time: '2026-11-30T06:31:53.0000000+00:00'
+- author: deltaSpawn0040
+  changes:
+    - type: Fix
+      message: ... you don't wanna know what was fixed here.
+  id: 921
+  time: '2026-12-01T08:00:34.0000000+00:00'
