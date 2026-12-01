@@ -7493,3 +7493,13 @@ Entries:
       message: 'various job QOL improvements on voyager '
   id: 925
   time: '2026-12-01T08:08:16.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Tweak
+      message: >-
+        Recipes now use the appropriate device for its type. Salads are made in
+        the food-o-mat, baked goods in the oven.
+    - type: Fix
+      message: Cheesecake balls now require honey, as specified in the yml.
+  id: 926
+  time: '2026-12-01T09:04:49.0000000+00:00'
