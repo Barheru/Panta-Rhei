@@ -1,0 +1,5 @@
+# tiles
+- type: latheRecipe
+  parent: BaseFauxTileRecipe
+  id: FauxTileAstroLunarRegolith
+  result: FloorTileItemLunarRegolith
