@@ -1,0 +1,11 @@
+﻿- type: entity
+  id: ActionLayEgg
+  name: Lay egg
+  description: Lays an unfertilized egg for use in cooking.
+  categories: [ HideSpawnMenu ]
+  components:
+      - type: Action
+        icon: _Euphoria/Interface/Actions/egg_chicken.png
+        useDelay: 5
+      - type: InstantAction
+        event: !type:SericultureActionEvent

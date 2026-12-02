@@ -15,3 +15,6 @@ trait-heavymachinery-desc =
     It might have been built for combat, or for a mining operation, all in all you're heavy, strong and durable.
     Thick internal struts, tougher alloys and reinforced joints let you endure a bit more abuse, as well as pry things slightly faster and hit things slightly harder.
     You are very heavy, trying to shove you is like trying to shove a smart fridge full of energy drinks, your body density is increased to 150% of normal.
+
+trait-egg-laying-name = Egg Layer
+trait-egg-laying-desc = Your body through either mutation, oviposition, cybernetic or noospheric influence has the ability to lay eggs.
