@@ -7503,3 +7503,11 @@ Entries:
       message: Cheesecake balls now require honey, as specified in the yml.
   id: 926
   time: '2026-12-01T09:04:49.0000000+00:00'
+- author: Lich-of-Flowers
+  changes:
+    - type: Fix
+      message: >-
+        Fixed a typo preventing a Hitman kit from granting an Identity Mask
+        Implanter.
+  id: 927
+  time: '2026-12-02T08:27:03.0000000+00:00'
