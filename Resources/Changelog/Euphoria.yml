@@ -7511,3 +7511,9 @@ Entries:
         Implanter.
   id: 927
   time: '2026-12-02T08:27:03.0000000+00:00'
+- author: Katarn1933
+  changes:
+    - type: Tweak
+      message: 'HGI technicians actually labeled cameras on Voyager. '
+  id: 928
+  time: '2026-12-02T08:28:10.0000000+00:00'
