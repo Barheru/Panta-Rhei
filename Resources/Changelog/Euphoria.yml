@@ -7523,3 +7523,9 @@ Entries:
       message: Added a fighting arena spawnable by admins.
   id: 929
   time: '2026-12-02T20:40:52.0000000+00:00'
+- author: deltaSpawn0040
+  changes:
+    - type: Add
+      message: Astro lunar regolith tiles
+  id: 930
+  time: '2026-12-02T20:41:45.0000000+00:00'
