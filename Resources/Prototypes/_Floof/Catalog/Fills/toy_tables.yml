@@ -189,6 +189,7 @@
     - id: BubblyNursePlushie
     - id: StoicPsionicPlushie
     - id: MoodyChemistPlushie
+    - id: PlushieTajaranChef
     - !type:GroupSelector # Hypnotemp
       children:
       - id: PlushieHypnoTempLO
