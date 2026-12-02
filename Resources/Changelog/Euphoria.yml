@@ -7517,3 +7517,9 @@ Entries:
       message: 'HGI technicians actually labeled cameras on Voyager. '
   id: 928
   time: '2026-12-02T08:28:10.0000000+00:00'
+- author: kivdon
+  changes:
+    - type: Add
+      message: Added a fighting arena spawnable by admins.
+  id: 929
+  time: '2026-12-02T20:40:52.0000000+00:00'
