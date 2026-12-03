@@ -28,7 +28,7 @@
 - type: trait
   id: Eldritch
   name: trait-eldritch-name
-  description: trait-eldrtich-desc
+  description: trait-eldritch-desc
   category: Languages
   cost: 1
   effects:
