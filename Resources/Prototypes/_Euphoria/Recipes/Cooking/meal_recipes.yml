@@ -6,6 +6,8 @@
   group: Breads
   solids:
     FoodUncookedHotdogBun: 1
+  recipeType:
+  - Oven
 
 # pies
 - type: microwaveMealRecipe
@@ -18,6 +20,8 @@
     FoodDoughPie: 1
     FoodBlackberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueberryPie
@@ -29,6 +33,8 @@
     FoodDoughPie: 1
     FoodBlueberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryPie
@@ -40,6 +46,8 @@
     FoodDoughPie: 1
     FoodRaspberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueRaspberryPie
@@ -51,6 +59,8 @@
     FoodDoughPie: 1
     FoodBlueRaspberry: 5
     FoodPlateTin: 1
+  recipeType:
+  - Oven
 
 # cakes - blueberry is already made from upstream, skipping in this file
 - type: microwaveMealRecipe
@@ -62,6 +72,8 @@
   solids:
     FoodCakePlain: 1
     FoodBlackberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryCake
@@ -72,6 +84,8 @@
   solids:
     FoodCakePlain: 1
     FoodRaspberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBlueRaspberryCake
@@ -82,6 +96,8 @@
   solids:
     FoodCakePlain: 1
     FoodBlueRaspberry: 3
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeFruitCake
@@ -96,6 +112,8 @@
     FoodRaspberry: 1
     FoodStrawberry: 1
     FoodApple: 1
+  recipeType:
+  - Oven
 
 # danish
 - type: microwaveMealRecipe
@@ -111,6 +129,8 @@
   solids:
     FoodBlueberry: 3
     FoodPlateMuffinTin: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeRaspberryDanish
@@ -125,6 +145,8 @@
   solids:
     FoodRaspberry: 3
     FoodPlateMuffinTin: 1
+  recipeType:
+  - Oven
 
 # taiyaki
 - type: microwaveMealRecipe
@@ -137,6 +159,8 @@
     IceCream: 10
   solids:
     FoodCakePlainSlice: 1 # to make it a bit easier to make
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiBlueberry
@@ -148,6 +172,8 @@
     BlueberrySyrup: 5 # we have syrup now so syrup TIME
   solids:
     FoodTaiyakiPlain: 1
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiStrawberry
@@ -159,6 +185,8 @@
     StrawberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiRaspberry
@@ -170,6 +198,8 @@
     RaspberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiChocolate
@@ -181,6 +211,8 @@
     ChocolateSyrup: 5
   solids:
     FoodTaiyakiPlain: 1
+  recipeType:
+  - Assembler
 
 - type: microwaveMealRecipe
   id: RecipeTaiyakiBlueRaspberry
@@ -192,6 +224,8 @@
     BlueRaspberrySyrup: 5
   solids:
     FoodTaiyakiPlain: 1
+  recipeType:
+  - Assembler
 
 # tumor bread
 - type: microwaveMealRecipe
@@ -206,6 +240,8 @@
     FoodBreadPlain: 1
     OrganAnimalHeart: 1
     FoodMeatRotten: 1
+  recipeType:
+  - Oven
 
 # pizza
 - type: microwaveMealRecipe
@@ -219,6 +255,8 @@
     FoodSausageRaw: 3
     FoodCheeseSlice: 1
     FoodTomato: 1
+  recipeType:
+  - Oven
 
 # sausage / animal protein / fat meals
 - type: microwaveMealRecipe
@@ -232,6 +270,8 @@
   solids:
     FoodSausageRaw: 1
     FoodButterSlice: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeBangersMash
@@ -256,6 +296,8 @@
     Gravy: 5
   solids:
     FoodDoughSlice: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe # Could be turned into a Deep Fry recipe once that is in a usable state?
   id: RecipeCorndog
@@ -267,6 +309,8 @@
     Cornmeal: 10
   solids:
     FoodSausageRaw: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipePoutine
@@ -292,6 +336,8 @@
     Flour: 5
   solids:
     FoodEgg: 1
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeTakosan
@@ -317,6 +363,8 @@
     Flour: 10
     Egg: 6
     Fat: 9
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipeToadInTheHole
@@ -331,6 +379,8 @@
     Gravy: 5
   solids:
     FoodSausageRaw: 2
+  recipeType:
+  - Oven
 
 - type: microwaveMealRecipe
   id: RecipePattyMelt

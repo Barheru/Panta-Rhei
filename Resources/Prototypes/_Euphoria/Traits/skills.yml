@@ -31,7 +31,7 @@
     factor: 0.9 #-10%
   #- !type:ModifyDamageable #unused for now as there is no method ported yet to apply damageModifierSets from a trait afaik
   #  damageModifierSet: Aestheticskutrait
-  # With a damage modifier set, this trait is meant to make slightly more vulnerable to shocks, 
+  # With a damage modifier set, this trait is meant to make slightly more vulnerable to shocks,
   # due to lesser electro-magnetic shielding and grounding of circuitery, beyond the lighter frame.
 
 - type: trait
@@ -60,7 +60,7 @@
     factor: 0.70 #-30%
   #- !type:ModifyDamageable #unused for now as there is no method ported yet to apply damageModifierSets from a trait afaik
   #  damageModifierSet: Porcelaindolltrait
-  # With a damage modifier set, this trait is meant to make way more vulnerable to shocks and rads, 
+  # With a damage modifier set, this trait is meant to make way more vulnerable to shocks and rads,
   # due to the near complete lack of shielding against harsh environements, beyond the lighter frame.
 
 - type: trait
@@ -103,5 +103,26 @@
       multiplier: 1.1
   #- !type:ModifyDamageable #unused for now as there is no method ported yet to apply damageModifierSets from a trait afaik
   #  damageModifierSet: HeavyMachinerytrait
-  # With a damage modifier set, this trait is meant to give slight heat, radiation and shock resistance, 
+  # With a damage modifier set, this trait is meant to give slight heat, radiation and shock resistance,
   # as they would have shielding for harsher conditions, beyond a stockier build for shear general durability.
+
+- type: trait
+  id: EggLaying
+  name: trait-egg-laying-name
+  description: trait-egg-laying-desc
+  category: Skills
+  cost: 4
+  conditions:
+  - !type:OneOfSpeciesCondition
+    invert: true
+    species:
+    - IPC
+  effects:
+  - !type:AddCompsEffect
+    components:
+    - type: Sericulture
+      productionLength: 5
+      entityProduced: FoodEgg # idk what the best solution is here but for now food egg, we have many egg sprites under Textures/_Floof/Objects/Fun/Lewd/egg.rsi, maybe a trait per egg idk
+      hungerCost: 6
+      action: ActionLayEgg
+      popupText: sericulture-failure-egg-laying-hunger  # we alter the popup text

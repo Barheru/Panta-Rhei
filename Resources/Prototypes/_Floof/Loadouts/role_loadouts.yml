@@ -133,10 +133,11 @@
   id: JobSecurityTechnician
   parent: JobBaseLoadout # Euphoria
   groups:
-  - SecurityHead
+  - FloofSecurityTechnicianHelmets # Euphoria
   - RoboticistGlasses
   - SecurityNeck
-  - PassengerFaceEuphoria # Euphoria
+  - PassengerFace # Euphoria
+  - FloofSecurityMasks # Euphoria - choose sec masks
   - SecurityJumpsuit
   - SecurityBackpack
   - FloofSecurityTechnicianBelts
@@ -148,8 +149,9 @@
   - Smokeables
   - SecurityJobTrinkets
   - GroupSpeciesBreathToolSecurity
-  - SecurityFirearm
-  - SecurityFirearmAmmo
+  - SecurityAllFirearm # Was SecurityFirearm
+  - SecurityAllAmmo # Was SecurityFirearmAmmo
   - FloofUndergarmentTopSecurityOfficer # Floof
   - FloofUndergarmentBottomSecurityOfficer # Floof
   - FloofSocksSecurityOfficer # Floof
+  - SecurityUtility # Euphoria

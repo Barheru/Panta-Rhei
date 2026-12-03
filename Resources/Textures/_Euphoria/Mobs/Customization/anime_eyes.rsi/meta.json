@@ -1,0 +1,23 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "APMK (Discord/Bsky)",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "eyes_inner",
+            "directions": 4
+        },
+        {
+            "name": "eyes_outer_top",
+            "directions": 4
+        },
+        {
+            "name": "eyes_outer_bottom",
+            "directions": 4
+        }
+    ]
+}

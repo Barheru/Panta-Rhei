@@ -1,1 +1,1 @@
-loadout-group-security-mask = Security Gas Mask
+loadout-group-security-mask = Security gas mask

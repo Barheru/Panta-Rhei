@@ -40,7 +40,7 @@
   - MagazinePistolCaselessRifleTranquilizer
   - AgentIDCard
   - ClothingBackpackChameleonFill
-  - VoiceMaskImplant
+  - VoiceMaskImplanter #Euphoria - ID is misspelled upstream
   - FakeMindShieldImplanter
 
 - type: thiefBackpackSet

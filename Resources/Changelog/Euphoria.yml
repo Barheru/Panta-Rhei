@@ -7455,3 +7455,83 @@ Entries:
       message: Changed "Nuclear Scientist" pda and title to "Reactor Operator" instead.
   id: 920
   time: '2026-11-30T06:31:53.0000000+00:00'
+- author: deltaSpawn0040
+  changes:
+    - type: Fix
+      message: ... you don't wanna know what was fixed here.
+  id: 921
+  time: '2026-12-01T08:00:34.0000000+00:00'
+- author: AlphaM01
+  changes:
+    - type: Add
+      message: Added Anime Eyes marking.
+  id: 922
+  time: '2026-12-01T08:03:59.0000000+00:00'
+- author: ASaltySeabass
+  changes:
+    - type: Add
+      message: >-
+        Security technicians can now select a gas mask and any sidearm, just
+        like the rest of the department.
+    - type: Tweak
+      message: >-
+        Corpsmen and Security Technicians can now select utility items in the
+        loadout.
+  id: 923
+  time: '2026-12-01T08:05:58.0000000+00:00'
+- author: SapphicBingus
+  changes:
+    - type: Add
+      message: >-
+        Added 4 new traits to represent bionic augmentations to unarmed attacks:
+        Plasteel Claws/Talons/Knuckles, and Crushing jaws.
+  id: 924
+  time: '2026-12-01T08:07:17.0000000+00:00'
+- author: JaDiDo
+  changes:
+    - type: Tweak
+      message: 'various job QOL improvements on voyager '
+  id: 925
+  time: '2026-12-01T08:08:16.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Tweak
+      message: >-
+        Recipes now use the appropriate device for its type. Salads are made in
+        the food-o-mat, baked goods in the oven.
+    - type: Fix
+      message: Cheesecake balls now require honey, as specified in the yml.
+  id: 926
+  time: '2026-12-01T09:04:49.0000000+00:00'
+- author: Lich-of-Flowers
+  changes:
+    - type: Fix
+      message: >-
+        Fixed a typo preventing a Hitman kit from granting an Identity Mask
+        Implanter.
+  id: 927
+  time: '2026-12-02T08:27:03.0000000+00:00'
+- author: Katarn1933
+  changes:
+    - type: Tweak
+      message: 'HGI technicians actually labeled cameras on Voyager. '
+  id: 928
+  time: '2026-12-02T08:28:10.0000000+00:00'
+- author: kivdon
+  changes:
+    - type: Add
+      message: Added a fighting arena spawnable by admins.
+  id: 929
+  time: '2026-12-02T20:40:52.0000000+00:00'
+- author: deltaSpawn0040
+  changes:
+    - type: Add
+      message: Astro lunar regolith tiles
+  id: 930
+  time: '2026-12-02T20:41:45.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: Added an Egg laying trait.
+  id: 931
+  time: '2026-12-02T20:48:28.0000000+00:00'

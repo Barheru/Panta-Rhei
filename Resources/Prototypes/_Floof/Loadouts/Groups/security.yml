@@ -199,6 +199,13 @@
   - ClothingBeltCombatUtilityFilled
   - ClothingBeltCombatUtilityAdvanced
 
+- type: loadoutGroup
+  id: FloofSecurityTechnicianHelmets
+  name: loadout-group-security-technician-helmets
+  parent: SecurityHead
+  loadouts:
+  - ClothingHeadHelmetSecTech
+
 
 # ======================================================== #
 # emotional support

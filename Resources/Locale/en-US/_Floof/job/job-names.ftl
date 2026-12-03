@@ -100,7 +100,7 @@ loadout-group-senior-engineer-pdas = Senior Engineer pda
 loadout-group-cataloger-pdas = Cataloger pda
 loadout-group-mantis-pdas = Mantis pda
 loadout-group-security-cadet-pdas =  Security Cadet pda
-loadout-group-security-sechtech-pdas = Security Tech pda
+loadout-group-security-sechtech-pdas = Security Technician pda
 loadout-group-security-detective-pdas = Detective pda
 loadout-group-security-corpsman-pdas = Corpsman pda
 loadout-group-security-prisonguard-pdas = Prison Guard pda
@@ -115,5 +115,3 @@ loadout-group-prisoner-pda = Prisoner pda
 loadout-group-lawyer-pda = Lawyer pda
 loadout-group-prosecutor-pda = Prosecutor pda
 loadout-group-clerk-pda = Clerk pda
-
-loadout-group-security-technician-belts = Security belts

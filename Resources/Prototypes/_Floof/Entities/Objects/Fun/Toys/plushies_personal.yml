@@ -2140,3 +2140,26 @@
     sprite: Objects/Fun/toys.rsi
     slots:
     - HEAD
+
+- type: entity
+  parent: PlushieHuman
+  id: PlushieTajaranChef
+  name: tajaran chef plushie
+  description: A spitting image of the Weiner Master himself.
+  components:
+  - type: Sprite
+    sprite: _Floof/Objects/Fun/floof_plush.rsi
+    state: cheftajaran
+  - type: UseDelay
+    delay: 2.0
+  - type: EmitSoundOnActivate
+    sound: &trill
+      path: /Audio/_Floof/Voice/Tajaran/FelineTrills-03.ogg
+  - type: EmitSoundOnUse
+    sound: *trill
+  - type: EmitSoundOnLand
+    sound: *cat_hiss1
+  - type: EmitSoundOnCollide
+    sound: *cat_hiss1
+  - type: MeleeWeapon
+    soundHit: *cat_hiss1

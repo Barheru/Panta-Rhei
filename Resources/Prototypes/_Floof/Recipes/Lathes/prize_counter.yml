@@ -1365,3 +1365,11 @@
   completetime: 0.1
   materials:
     PrizeTicket: 100
+
+- type: latheRecipe
+  id: PlushieTajaranChef
+  result: PlushieTajaranChef
+  applyMaterialDiscount: false
+  completetime: 0.1
+  materials:
+    PrizeTicket: 100

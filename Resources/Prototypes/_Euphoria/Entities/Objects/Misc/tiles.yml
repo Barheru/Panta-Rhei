@@ -1,4 +1,4 @@
-﻿# mushwood floor
+# mushwood floor
 - type: entity
   name: mushwood floor
   parent: FloorTileItemBase
@@ -41,3 +41,31 @@
   id: MushWoodFloorBroken
   name: mushwood floor broken
   sprite: /Textures/_Euphoria/Tiles/mushwood-floor-broken.png
+
+# Astro Lunar Regolith
+
+- type: entity
+  id: FloorTileItemLunarRegolith
+  name: astro lunar regolith floor
+  description: The bean counters told me we literally could not afford seven spesos worth of moondust, much less seventy million. Bought it anyway, ground it up, turned it into a floor tile!
+  parent: FloorTileItemBase
+  components:
+  - type: Sprite
+    sprite: /Textures/_Euphoria/Tiles/astro-lunar-regolith.rsi
+    state: LunarRegolith-icon
+  - type: Item
+    heldPrefix: lunar
+  - type: FloorTile
+    outputs:
+    - FloorAstroLunarRegolith
+  - type: Stack
+    stackType: StackFloorTileLunarRegolith
+  # - type: Construction # I copied these from TileMushWood. I'd welcome anyone who wants to to give these a recipe, the only reason they don't have one is because I didn't want to spend time on it.
+  #   graph: TileMushWood
+  #   node: mushwoodtile
+
+- type: stack
+  id: StackFloorTileLunarRegolith
+  name: tiles-lunar-regolith
+  spawn: FloorTileItemLunarRegolith
+  maxCount: 30
