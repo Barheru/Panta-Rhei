@@ -23,6 +23,9 @@ trait-Ratvarian-desc =
     The language of the cult of Ratvar. Enigmatic, guttural, and difficult to pronounce.
     With some effort it can be understood by those not affiliated with the cult, but for you it comes naturally.
 
+trait-eldritch-name = {language-Eldritch-name}
+trait-eldritch-desc = {language-Eldritch-description}
+
 trait-Azaziba-name = {language-Azaziba-name}
 trait-Azaziba-desc = {language-Azaziba-description}
 

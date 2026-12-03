@@ -26,6 +26,19 @@
     - Ratvarian
 
 - type: trait
+  id: Eldritch
+  name: trait-eldritch-name
+  description: trait-eldrtich-desc
+  category: Languages
+  cost: 1
+  effects:
+  - !type:ModifyLanguagesTraitEffect
+    languagesSpoken:
+    - Eldritch
+    languagesUnderstood:
+    - Eldritch
+
+- type: trait
   id: Tradeband
   name: trait-Tradeband-name
   description: trait-Tradeband-desc
