@@ -54,7 +54,6 @@
     allowedVerbs:
     - Hug
     - Pet
-    - Lick
 
 - type: entity
   parent: BasePlushie
