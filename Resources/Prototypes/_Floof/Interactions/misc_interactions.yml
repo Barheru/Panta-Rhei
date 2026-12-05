@@ -13,6 +13,7 @@
     - !type:EntityWhitelistRequirement
       whitelist:
         components: [MobState, Edible] # Don't go around biting inanimate objects.
+        tags: [Pen] # ...unless they're pens
     - !type:SlotObstructionRequirement
       slot: MASK
   action:
