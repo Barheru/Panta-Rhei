@@ -72,7 +72,7 @@
       - !type:EntityWhitelistRequirement
         whitelist:
           components: [MobState, Anomaly, Edible] # TODO check if can be metabolized
-          tags: [Window] # yes.
+          tags: [Window, Pen, Ore, Trash] # yes.
     - !type:SlotObstructionRequirement
       slot: MASK
   action:
