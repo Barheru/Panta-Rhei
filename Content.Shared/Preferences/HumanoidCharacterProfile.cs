@@ -22,7 +22,6 @@ using Robust.Shared;
 using YamlDotNet.RepresentationModel;
 using Content.Shared._CD.Records; // CD - Character Records
 using Content.Shared.FixedPoint; // CD - Allergies
-using Content.Shared._CD.Body;
 using Content.Shared._DV.Traits; // DeltaV - Traits rework
 using Content.Shared._DV.Species;
 using Content.Shared._Floof.Humanoid; // DeltaV - Species hiding
@@ -151,7 +150,7 @@ namespace Content.Shared.Preferences
 
         // Euph - port from CD
         [DataField("cosmaticDriftAllergies")]
-        public Dictionary<string, AllergyData> CDAllergies = new();
+        public Dictionary<string, FixedPoint2> CDAllergies = new();
         // End CD - Character records
 
         public HumanoidCharacterProfile(
@@ -172,7 +171,7 @@ namespace Content.Shared.Preferences
             // Begin CD - Character Records
             float height,
             PlayerProvidedCharacterRecords? cdCharacterRecords,
-            Dictionary<string, AllergyData> cdAllergies
+            Dictionary<string, FixedPoint2> cdAllergies
             // End CD - Character Records
         )
         {
@@ -381,9 +380,9 @@ namespace Content.Shared.Preferences
             return new HumanoidCharacterProfile(this) { CDCharacterRecords = records };
         }
 
-        public HumanoidCharacterProfile WithCDAllergies(Dictionary<string, AllergyData> allergies)
+        public HumanoidCharacterProfile WithCDAllergies(Dictionary<string, FixedPoint2> allergies)
         {
-            return new HumanoidCharacterProfile(this) { CDAllergies = allergies.ToDictionary(pair => pair.Key, pair => new AllergyData { Intensity =  pair.Value.Intensity, ReactionReagent =  pair.Value.ReactionReagent }) };
+            return new HumanoidCharacterProfile(this) { CDAllergies = allergies };
         }
         // End CD - Character Records
 
