@@ -44,3 +44,27 @@
         Heat: 20 # these will hurt but wont down an armored target with 5 shots
     soundHit:
       collection: MeatLaserImpact
+
+- type: entity
+  id: BulletKineticGlacite # Used for glacite upgrade pistol
+  name: glacite rapid kinetic bolt
+  parent: RapidBulletKinetic
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 8
+        Cold: 1
+
+- type: entity
+  id: BulletKineticMagmite # Used for magmite upgrade pistol
+  name: magmite rapid kinetic bolt
+  parent: RapidBulletKinetic
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 8
+        Heat: 1

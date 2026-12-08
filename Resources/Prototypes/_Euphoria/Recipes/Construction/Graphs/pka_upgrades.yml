@@ -1,0 +1,45 @@
+﻿- type: constructionGraph
+  id: ProtoKineticPistolMagmite
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: magmitepkapistol
+      steps:
+      - tag: MagmiteUpgradePart
+        icon:
+          sprite: _Euphoria/Objects/Weapons/Crusher/magmite_upgrade_part.rsi
+          state: magmite-parts
+        name: construction-graph-tag-magmite-crusher-part
+        doAfter: 2
+      - tag: UpgradeablePKAPistol
+        icon:
+          sprite: _Lavaland/Objects/Weapons/Guns/Basic/kinetic_pistol.rsi
+          state: icon
+        name: construction-graph-tag-upgradeable-pka-pistol
+        doAfter: 2
+  - node: magmitepkapistol
+    entity: WeaponProtoKineticPistolMagmite
+
+- type: constructionGraph
+  id: ProtoKineticPistolGlacite
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: glacitepkapistol
+      steps:
+      - tag: GlaciteUpgradePart
+        icon:
+          sprite: _Euphoria/Objects/Weapons/Crusher/glacite_upgrade_part.rsi
+          state: glacite-parts
+        name: construction-graph-tag-glacite-crusher-part
+        doAfter: 2
+      - tag: UpgradeablePKAPistol
+        icon:
+          sprite: _Lavaland/Objects/Weapons/Guns/Basic/kinetic_pistol.rsi
+          state: icon
+        name: construction-graph-tag-upgradeable-pka-pistol
+        doAfter: 2
+  - node: glacitepkapistol
+    entity: WeaponProtoKineticPistolGlacite
