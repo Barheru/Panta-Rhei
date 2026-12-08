@@ -124,3 +124,6 @@
   - type: ContainerContainer
     containers:
       upgrades: !type:Container
+  - type: Tag # Euphropia - upgradeable pka tag
+    tags:
+    - UpgradeablePKAPistol

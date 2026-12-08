@@ -25,3 +25,11 @@
 - type: lobbyBackground
   id: CriticalAnomaly
   background: /Textures/_Euphoria/LobbyScreens/Critical_Anomaly.png
+  
+- type: lobbyBackground
+  id: ProximitySuffering
+  background: /Textures/_Euphoria/LobbyScreens/ProximitySuffering.png
+  
+- type: lobbyBackground
+  id: somethingisdifferent
+  background: /Textures/_Euphoria/LobbyScreens/somethingisdifferent.png
