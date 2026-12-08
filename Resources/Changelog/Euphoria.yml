@@ -7535,3 +7535,11 @@ Entries:
       message: Added an Egg laying trait.
   id: 931
   time: '2026-12-02T20:48:28.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: >-
+        PKA Pistols can now be upgraded into their Glacite and Magmite variants
+        just like crushers.
+  id: 932
+  time: '2026-12-08T10:35:25.0000000+00:00'
