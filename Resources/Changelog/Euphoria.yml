@@ -7562,3 +7562,9 @@ Entries:
         skirts.
   id: 934
   time: '2026-12-10T09:43:14.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Station borgs should now be able to see job icons again.
+  id: 935
+  time: '2026-12-10T09:44:07.0000000+00:00'
