@@ -957,7 +957,7 @@
         conditions:
           - !type:MetabolizerTypeCondition
             type: [Slime] # Feeds Slimes
-            inverted: true
+            # inverted: true # Euphoria: The above statement was false, now it is true
       - !type:HealthChange
         conditions:
         - !type:ReagentCondition
@@ -965,7 +965,7 @@
           min: 1
         - !type:MetabolizerTypeCondition
           type: [Slime] # Will heal slimes who ingest
-          inverted: true
+          # inverted: true # Euphoria: The above statement was false, now it is true
         damage:
           types:
             Bloodloss: -0.5
