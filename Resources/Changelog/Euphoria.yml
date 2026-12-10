@@ -7568,3 +7568,11 @@ Entries:
       message: Station borgs should now be able to see job icons again.
   id: 935
   time: '2026-12-10T09:44:07.0000000+00:00'
+- author: ScarlettJFG
+  changes:
+    - type: Fix
+      message: >-
+        Slime's Delight had the wrong effects according to comments in the file,
+        This has been fixed.
+  id: 936
+  time: '2026-12-10T09:45:13.0000000+00:00'
