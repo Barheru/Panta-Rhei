@@ -7552,3 +7552,13 @@ Entries:
         one.
   id: 933
   time: '2026-12-10T09:42:28.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Security should now have access to the blue svalinn again
+    - type: Fix
+      message: >-
+        Give security access to the red senor security officer jumpsuit and
+        skirts.
+  id: 934
+  time: '2026-12-10T09:43:14.0000000+00:00'
