@@ -4,6 +4,16 @@
   equipment:
     jumpsuit: ClothingUniformJumpsuitSecSummer
 
+- type: loadout
+  id: ClothingUniformJumpsuitSeniorOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorOfficer
+
+- type: loadout
+  id: ClothingUniformJumpskirtSeniorOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorOfficer
+
 # gloves
 - type: loadout
   id: ClothingHandsSecurityWarmers

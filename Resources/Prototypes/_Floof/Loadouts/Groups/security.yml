@@ -5,6 +5,8 @@
   abstract: true
   loadouts:
   - UniformJumpsuitSecSummer
+  - ClothingUniformJumpsuitSeniorOfficer
+  - ClothingUniformJumpskirtSeniorOfficer
   - SeniorSecOfficerJumpsuit
   - SeniorSecOfficerJumpskirt
   - SeniorSecOfficerTurtlesuit
