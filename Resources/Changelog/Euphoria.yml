@@ -7543,3 +7543,12 @@ Entries:
         just like crushers.
   id: 932
   time: '2026-12-08T10:35:25.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: >-
+        Station records should now display proper custom species names and not
+        refresh your entire screen when trying to look at a players record with
+        one.
+  id: 933
+  time: '2026-12-10T09:42:28.0000000+00:00'
