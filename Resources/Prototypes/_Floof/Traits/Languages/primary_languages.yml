@@ -8,6 +8,16 @@
   effects:
   - !type:ReplaceNaturalLanguageTraitEffect
     language: Ratvarian
+    
+- type: trait
+  id: NaturalEldritch
+  name: trait-NaturalEldritch-name
+  description: trait-NaturalEldritch-desc
+  category: NaturalLanguages
+  cost: 0
+  effects:
+  - !type:ReplaceNaturalLanguageTraitEffect
+    language: Eldritch
 
 - type: trait
   id: NaturalChittin

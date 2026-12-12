@@ -3,6 +3,9 @@ trait-NaturalRatvarian-desc =
     The language of the cult of Ratvar. Enigmatic, guttural, and difficult to pronounce.
     You speak this instead of your species's usual natural language.
 
+trait-NaturalEldritch-name = Natural Eldritch Speaker
+trait-NaturalEldritch-desc = The language of the followers of the God of Blood, consisting of screeches and mumbles. Through curse or destiny or some other road, you speak this instead of your specie's usual natural language.
+
 trait-NaturalChittin-name = Natural Chittin Speaker
 trait-NaturalChittin-desc =
     A language consisting of clicks, buzzes, and some variety of harsh insect sounds.
