@@ -20,7 +20,7 @@
 
 - files: ["The_Last_Supper.png"]
   license: "CC-BY-SA-4.0"
-  copyright: "barheru"
+  copyright: "Barheru on Github and Discord"
   source: "https://github.com/Floof-Station/Panta-Rhei/pull/600"
 
 - files: ["space_waltz.png"]
@@ -35,5 +35,15 @@
   
 - files: ["Critical_Anomaly.png"]
   license: "CC-BY-SA-4.0"
-  copyright: "uhhbridget"
+  copyright: "uhhbridget on Discord"
   source: "https://github.com/Floof-Station/Panta-Rhei/pull/1193"
+  
+- files: ["ProximitySuffering.png"]
+  license: "CC-BY-NC-4.0"
+  copyright: "FraughtFaun on Discord and socials"
+  source: "https://github.com/Euphoria-Station/Panta-Rhei/pull/1308"
+  
+- files: ["somethingisdifferent.png"]
+  license: "CC-BY-NC-SA-4.0"
+  copyright: "baddragonofficial on discord"
+  source: "https://github.com/Euphoria-Station/Panta-Rhei/pull/1308"

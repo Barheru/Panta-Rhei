@@ -17,7 +17,7 @@
   - StationEngineerHead
   - FloofEngineeringGlasses # Floofstation glasses
   - StationEngineerNeck # DeltaV
-  - PassengerFaceEuphoria # Euphoria
+  - PassengerFace # Euphoria
   - SeniorEngineerJumpsuit # floofstation
   - StationEngineerGloves # floostation
   - StationEngineerBelts # floofstation
@@ -65,7 +65,7 @@
   - ScientistHead
   - Glasses
   - ScientistNeck
-  - PassengerFaceEuphoria # Euphoria
+  - PassengerFace # Euphoria
   - SeniorResearcherJumpsuits #floofstation
   - ScientistBackpack
   - ScientistOuterClothing
@@ -87,7 +87,8 @@
   - SecurityHead
   - SecurityEyewear # DeltaV - Security eyewear with prescription options
   - SecurityNeck # DeltaV
-  - PassengerFaceEuphoria # Euphoria
+  - PassengerFace # Euphoria
+  - FloofSecurityMasks # Euphoria - was forgotten
   - SeniorOfficerJumpsuits # floofstation
   - SecurityBackpack
   - SecurityOuterClothingDeltaV # DeltaV - Switched to DeltaV version, was SecurityOuterClothing
@@ -113,9 +114,8 @@
   - CargoTechnicianHead
   - Glasses
   - CargoTechnicianNeck # DeltaV
-  - PassengerFaceEuphoria # Euphoria
+  - PassengerFace # Euphoria
   - CargoTechnicianJumpsuit # floofstation - there are no special jumpsuits/skirts for inventory spec so we will use cargo techs to make it easier
-  - InventorySpecialistMisc # floofstation
   - PassengerGloves #floofstation
   - CargoTechnicianBackpack
   - CargoTechnicianOuterClothing
@@ -123,6 +123,7 @@
   - CargoTechnicianShoes
   - Survival
   - Smokeables
+  - InventorySpecialistMisc # Euphroia - since these spawn in backpacks, they have to be after the backpack selection
   - CargoTechnicianJobTrinkets
   - GroupSpeciesBreathTool
   - FloofUndergarmentTopCargotech

@@ -126,7 +126,6 @@
   - FauxTileDesertAstroSand
   - FauxTileAstroIronsand
   - FauxTileAstroIronsandBorderless
-  - FauxTileAstroLunarRegolith # Euphoria
 
 - type: technology
   id: BiochemicalStasis
@@ -209,7 +208,7 @@
   - ClothingBackpackWaterTank
 
 # DeltaV - Telepad removed for benefit of cargo pilots + logi gameplay flow.
-# Euph - Hahaha no. Re-enabling this.
+# Euph - Hahaha no. Re-enabling this. 
 - type: technology
   id: BluespaceCargoTransport
   name: research-technology-bluespace-cargo-transport
@@ -249,7 +248,7 @@
   #cost: 10000
  # recipeUnlocks:
  # - ClothingShoesBootsSpeed
-
+ 
 - type: technology
   id: BluespaceChemistry
   name: research-technology-bluespace-chemistry

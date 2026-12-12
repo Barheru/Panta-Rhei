@@ -19,13 +19,13 @@
 - type: startingGear
   id: PrisonerGear
   equipment:
-    id: PrisonerPDA
+    #id: PrisonerPDA # Euphoria - let loadouts handle pdas
     ears: ClothingHeadsetPrison
 
 - type: chameleonOutfit
   id: PrisonerChameleonOutfit
   job: Prisoner
   equipment:
-    #id: PrisonerPDA # Floofstation - let loadouts handle pdas
+    id: PrisonerPDA
     ears: ClothingHeadsetPrison
     jumpsuit: ClothingUniformJumpsuitPrisoner

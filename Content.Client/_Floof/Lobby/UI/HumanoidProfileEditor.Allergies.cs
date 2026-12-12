@@ -1,7 +1,7 @@
 using System.Linq;
 using Content.Client._CD.Humanoid;
 using Content.Shared.Chemistry.Reagent;
-using Content.Shared._CD.Body; //Allergy Update
+using Content.Shared.FixedPoint;
 
 namespace Content.Client.Lobby.UI;
 
@@ -10,7 +10,7 @@ public sealed partial class HumanoidProfileEditor
     // Port from CD
     private readonly AllergyPicker _allergiesTab;
 
-    private void UpdateAllergies(Dictionary<ReagentPrototype, AllergyData> allergies)
+    private void UpdateAllergies(Dictionary<ReagentPrototype, FixedPoint2> allergies)
     {
         Profile = Profile?.WithCDAllergies(allergies.Select(allergy => (allergy.Key.ID, allergy.Value))
             .ToDictionary());
@@ -24,8 +24,8 @@ public sealed partial class HumanoidProfileEditor
             return;
         }
 
-        var allergies = new Dictionary<ReagentPrototype, AllergyData>();
-        foreach (var entry in (Dictionary<string, AllergyData>) Profile.CDAllergies)
+        var allergies = new Dictionary<ReagentPrototype, FixedPoint2>();
+        foreach (var entry in (Dictionary<string, FixedPoint2>) Profile.CDAllergies)
         {
             if (!_prototypeManager.TryIndex(entry.Key, out ReagentPrototype? reagent))
                 continue;
