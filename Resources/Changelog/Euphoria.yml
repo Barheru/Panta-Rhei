@@ -7576,3 +7576,21 @@ Entries:
         This has been fixed.
   id: 936
   time: '2026-12-10T09:45:13.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: The non-upgraded PKA variants can be purchased in the salvage vendor.
+    - type: Remove
+      message: >-
+        The place holder salvage firearms have been removed from the salvage
+        vendor.
+    - type: Fix
+      message: >-
+        The PKA Range upgrade should now apply to all projectiles fired from the
+        pka shotgun.
+    - type: Tweak
+      message: >-
+        The amount of range provided by the PKA Range upgrade has been slightly
+        reduced.
+  id: 937
+  time: '2026-12-12T02:58:29.0000000+00:00'
