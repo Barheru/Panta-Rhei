@@ -1,6 +1,7 @@
 using System.Numerics;
 using Content.Server.Cargo.Systems;
 using Content.Server.Weapons.Ranged.Components;
+using Content.Shared._DV.Weapons.Ranged.Upgrades;
 using Content.Shared.Cargo;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Systems;
@@ -20,7 +21,10 @@ using Robust.Shared.Utility;
 using Robust.Shared.Random;
 using Content.Shared.Interaction; // Frontier
 using Content.Shared.Examine; // Frontier
-using Content.Shared.Power; // Frontier
+using Content.Shared.Power;
+using Content.Shared.Weapons.Ranged.Upgrades;
+using Content.Shared.Weapons.Ranged.Upgrades.Components;
+using Robust.Shared.Spawners; // Frontier
 
 namespace Content.Server.Weapons.Ranged.Systems;
 
@@ -28,6 +32,7 @@ public sealed partial class GunSystem : SharedGunSystem
 {
     [Dependency] private readonly PricingSystem _pricing = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;
+    [Dependency] private readonly GunUpgradeSystem _gunUpgrade = default!;
 
     private const float DamagePitchVariation = 0.05f;
 
@@ -180,21 +185,28 @@ public sealed partial class GunSystem : SharedGunSystem
                 RaiseLocalEvent(gun, ref spreadEvent);
 
                 var angles = LinearSpread(mapAngle - spreadEvent.Spread / 2,
-                    mapAngle + spreadEvent.Spread / 2, ammoSpreadComp.Count);
+                    mapAngle + spreadEvent.Spread / 2, ammoSpreadComp.Count); // Euphoria - pka shotguns
 
+                // Original projectile
                 ShootOrThrow(ammoEnt, angles[0].ToVec(), gunVelocity, gun, user);
+                ApplyRangeUpgrade(gun, ammoEnt); // Euphroia - pka shotguns
                 shotProjectiles.Add(ammoEnt);
 
+                // Additional spread projectiles
                 for (var i = 1; i < ammoSpreadComp.Count; i++)
                 {
                     var newuid = Spawn(ammoSpreadComp.Proto, fromEnt);
+
                     ShootOrThrow(newuid, angles[i].ToVec(), gunVelocity, gun, user);
+                    ApplyRangeUpgrade(gun, newuid); // Euphoria - pka shotguns
+
                     shotProjectiles.Add(newuid);
                 }
             }
             else
             {
                 ShootOrThrow(ammoEnt, mapDirection, gunVelocity, gun, user);
+                ApplyRangeUpgrade(gun, ammoEnt); // Euphoria - pka shotguns
                 shotProjectiles.Add(ammoEnt);
             }
 
@@ -299,6 +311,24 @@ public sealed partial class GunSystem : SharedGunSystem
         if (!playedSound && weaponSound != null)
         {
             Audio.PlayPvs(weaponSound, otherEntity);
+        }
+    }
+
+    // Euphoria - Applies the range upgrade to the projectiles fired from the pka that has the upgrade installed
+    private void ApplyRangeUpgrade(EntityUid gun, EntityUid projectile)
+    {
+        if (!TryComp<UpgradeableGunComponent>(gun, out var upgradeable))
+            return;
+
+        foreach (var upgrade in _gunUpgrade.GetCurrentUpgrades((gun, upgradeable)))
+        {
+            if (!TryComp<GunUpgradeRangeComponent>(upgrade, out var rangeUpgrade))
+                continue;
+
+            if (!TryComp<TimedDespawnComponent>(projectile, out var despawn))
+                continue;
+
+            despawn.Lifetime *= rangeUpgrade.Coefficient;
         }
     }
 }

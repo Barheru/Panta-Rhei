@@ -63,7 +63,7 @@
     tags: [ GunUpgradeRange ]
     examineText: gun-upgrade-examine-text-range
   - type: GunUpgradeRange # Euphoria - actually upgrade range not speed
-    coefficient: 1.5 # DeltaV - lowered further to account for increased base range
+    coefficient: 1.2 # DeltaV - lowered further to account for increased base range, Euphoria - had to decrease this more 5 range upgrades would just be WAY TO MUCH
   - type: GunUpgradeCost # Euphoria - add costs back
     cost: 20
   # Floofstation - lavaland pka changes end
