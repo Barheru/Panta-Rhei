@@ -63,6 +63,28 @@
     sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/geiru.rsi
 
 - type: entity
+  parent: [ClothingUniformBase, BaseCommandContraband]
+  id: ClothingUniformJumpsuitCaptainFormal
+  name: captain's formal jumpsuit
+  description: A formal blue jumpsuit with golden trim and badge for the snazzy captains who don't want to deal with the uncomfiness of a proper formal suit.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/captain_formal_jumpsuit.rsi
+  - type: Clothing
+    sprite: _Euphoria/Clothing/Uniforms/Jumpsuit/captain_formal_jumpsuit.rsi
+
+- type: entity
+  parent: [ClothingUniformSkirtBase, BaseCommandContraband]
+  id: ClothingUniformJumpskirtCaptainFormal
+  name: captain's formal jumpskirt
+  description: A formal blue jumpskirt with golden trim and badge for the snazzy captains who don't want to deal with the uncomfiness of a formal dress.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/captain_formal_jumpskirt.rsi
+  - type: Clothing
+    sprite: _Euphoria/Clothing/Uniforms/Jumpskirt/captain_formal_jumpskirt.rsi
+
+- type: entity
   parent: ClothingUniformSkirtBase
   id: ClothingUniformCaptainLongJumpskirt
   name: captain's long jumpskirt
