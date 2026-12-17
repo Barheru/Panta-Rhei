@@ -7608,3 +7608,9 @@ Entries:
         bite pens.
   id: 939
   time: '2026-12-17T12:41:15.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Tweak
+      message: Made the sec quadborg blue for bluesec.
+  id: 940
+  time: '2026-12-17T12:43:01.0000000+00:00'
