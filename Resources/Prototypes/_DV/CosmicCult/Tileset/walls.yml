@@ -149,6 +149,9 @@
       behaviors:
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
+  - type: Tag # Euphoria - to be licked, they must be tagged
+    tags:
+      - Window
 
 - type: entity
   parent: WindowCosmicCultDiagonal
@@ -173,3 +176,6 @@
   - type: Icon
     sprite: _DV/CosmicCult/Tileset/cosmicwindow_dark_diagonal.rsi
     state: cosDwindow0
+  - type: Tag # Euphoria - to be licked, they must be tagged
+    tags:
+      - Window
