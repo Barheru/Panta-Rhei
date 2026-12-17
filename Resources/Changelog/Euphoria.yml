@@ -7614,3 +7614,17 @@ Entries:
       message: Made the sec quadborg blue for bluesec.
   id: 940
   time: '2026-12-17T12:43:01.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Add
+      message: Surgery. Surgery actions can be taken on mobs that support it.
+    - type: Tweak
+      message: >-
+        LewdOrgans now identify as a type of sexual organ that can be
+        referenced.
+    - type: Add
+      message: Ability to repair heat damage through surgery.
+    - type: Add
+      message: Ability to remove damage by replacing organs.
+  id: 941
+  time: '2026-12-17T12:45:15.0000000+00:00'
