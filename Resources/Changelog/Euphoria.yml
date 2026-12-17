@@ -7628,3 +7628,11 @@ Entries:
       message: Ability to remove damage by replacing organs.
   id: 941
   time: '2026-12-17T12:45:15.0000000+00:00'
+- author: LynnWaffle
+  changes:
+    - type: Add
+      message: >-
+        Two new Captain uniforms, fresh off of Central Command's (or whoever
+        they pay to make clothing's) presses.
+  id: 942
+  time: '2026-12-17T12:47:02.0000000+00:00'
