@@ -191,6 +191,7 @@
   - type: Tag
     tags:
     - Pizza
+    - Fruit # Euphoria - tag parity with slice
 
 - type: entity
   name: slice of pesto pizza
