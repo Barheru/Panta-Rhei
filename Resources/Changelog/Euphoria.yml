@@ -7600,3 +7600,11 @@ Entries:
       message: Sample Collectors will not roll antag roles.
   id: 938
   time: '2026-12-17T12:39:01.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Add
+      message: >-
+        Added the ability to lick pens, ores, and trash. Added the ability to
+        bite pens.
+  id: 939
+  time: '2026-12-17T12:41:15.0000000+00:00'
