@@ -94,6 +94,9 @@
       sprite: Structures/Windows/cracks.rsi
   - type: RadiationBlocker
     resistance: 5
+  - type: Tag # Euphoria - to be licked, they must be tagged
+    tags:
+      - Window
 
 - type: entity
   id: WindowCosmicCultDark
@@ -109,6 +112,9 @@
     state: full
   - type: IconSmooth
     base: cosDwindow
+  - type: Tag # Euphoria - to be licked, they must be tagged
+    tags:
+      - Window
 
 - type: entity
   parent: WallShuttleDiagonal
