@@ -18,7 +18,14 @@ public sealed partial class GeneralRecord : Control
         Age.Text = Loc.GetString("general-station-record-console-record-age", ("age", record.Age.ToString()));
         Title.Text = Loc.GetString("general-station-record-console-record-title",
             ("job", Loc.GetString(record.JobTitle)));
-        var species = Loc.GetString(prototypeManager.Index<SpeciesPrototype>(record.Species).Name);
+        // Euphoria changes start
+        // was: var species = Loc.GetString(prototypeManager.Index<SpeciesPrototype>(record.Species).Name);
+        // The previous line above only checks for valid species prototypes, which custom species names are not
+        // if the species exists as a prototype grab its ftl, if it does not use what the player set
+        var species = prototypeManager.TryIndex<SpeciesPrototype>(record.Species, out var speciesPrototype)
+            ? Loc.GetString(speciesPrototype.Name)
+            : record.Species;
+        // Euphoria changes end
         Species.Text = Loc.GetString("general-station-record-console-record-species", ("species", species));
         Gender.Text = Loc.GetString("general-station-record-console-record-gender",
             ("gender", record.Gender.ToString()));

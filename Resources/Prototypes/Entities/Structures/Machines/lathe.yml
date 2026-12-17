@@ -660,6 +660,7 @@
     # Euphoria section
     - ClothingEpistemicsEuphoria
     - ClothingPassengerEuphoria
+    - ClothingCaptainEuphoria
     # Euphoria section end
   - type: EmagLatheRecipes
     emagStaticPacks:

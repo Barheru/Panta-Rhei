@@ -1,0 +1,16 @@
+﻿# pistols
+- type: construction
+  id: ProtoKineticPistolMagmite
+  graph: ProtoKineticPistolMagmite
+  startNode: start
+  targetNode: magmitepkapistol
+  category: construction-category-utilities
+  objectType: Item
+
+- type: construction
+  id: ProtoKineticPistolGlacite
+  graph: ProtoKineticPistolGlacite
+  startNode: start
+  targetNode: glacitepkapistol
+  category: construction-category-utilities
+  objectType: Item

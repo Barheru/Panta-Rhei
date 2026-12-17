@@ -12,3 +12,9 @@
   id: ClothingPassengerEuphoria
   recipes:
   - ClothingOuterLustroEcclesiaWinterCoat
+
+- type: latheRecipePack
+  id: ClothingCaptainEuphoria
+  recipes:
+  - ClothingUniformJumpskirtCaptainFormal
+  - ClothingUniformJumpsuitCaptainFormal

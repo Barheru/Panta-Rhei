@@ -7535,3 +7535,104 @@ Entries:
       message: Added an Egg laying trait.
   id: 931
   time: '2026-12-02T20:48:28.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: >-
+        PKA Pistols can now be upgraded into their Glacite and Magmite variants
+        just like crushers.
+  id: 932
+  time: '2026-12-08T10:35:25.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: >-
+        Station records should now display proper custom species names and not
+        refresh your entire screen when trying to look at a players record with
+        one.
+  id: 933
+  time: '2026-12-10T09:42:28.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Security should now have access to the blue svalinn again
+    - type: Fix
+      message: >-
+        Give security access to the red senor security officer jumpsuit and
+        skirts.
+  id: 934
+  time: '2026-12-10T09:43:14.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Fix
+      message: Station borgs should now be able to see job icons again.
+  id: 935
+  time: '2026-12-10T09:44:07.0000000+00:00'
+- author: ScarlettJFG
+  changes:
+    - type: Fix
+      message: >-
+        Slime's Delight had the wrong effects according to comments in the file,
+        This has been fixed.
+  id: 936
+  time: '2026-12-10T09:45:13.0000000+00:00'
+- author: Dunrab
+  changes:
+    - type: Add
+      message: The non-upgraded PKA variants can be purchased in the salvage vendor.
+    - type: Remove
+      message: >-
+        The place holder salvage firearms have been removed from the salvage
+        vendor.
+    - type: Fix
+      message: >-
+        The PKA Range upgrade should now apply to all projectiles fired from the
+        pka shotgun.
+    - type: Tweak
+      message: >-
+        The amount of range provided by the PKA Range upgrade has been slightly
+        reduced.
+  id: 937
+  time: '2026-12-12T02:58:29.0000000+00:00'
+- author: sprkl
+  changes:
+    - type: Fix
+      message: Sample Collectors will not roll antag roles.
+  id: 938
+  time: '2026-12-17T12:39:01.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Add
+      message: >-
+        Added the ability to lick pens, ores, and trash. Added the ability to
+        bite pens.
+  id: 939
+  time: '2026-12-17T12:41:15.0000000+00:00'
+- author: Barheru
+  changes:
+    - type: Tweak
+      message: Made the sec quadborg blue for bluesec.
+  id: 940
+  time: '2026-12-17T12:43:01.0000000+00:00'
+- author: SyaoranFox
+  changes:
+    - type: Add
+      message: Surgery. Surgery actions can be taken on mobs that support it.
+    - type: Tweak
+      message: >-
+        LewdOrgans now identify as a type of sexual organ that can be
+        referenced.
+    - type: Add
+      message: Ability to repair heat damage through surgery.
+    - type: Add
+      message: Ability to remove damage by replacing organs.
+  id: 941
+  time: '2026-12-17T12:45:15.0000000+00:00'
+- author: LynnWaffle
+  changes:
+    - type: Add
+      message: >-
+        Two new Captain uniforms, fresh off of Central Command's (or whoever
+        they pay to make clothing's) presses.
+  id: 942
+  time: '2026-12-17T12:47:02.0000000+00:00'

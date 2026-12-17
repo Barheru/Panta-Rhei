@@ -61,18 +61,12 @@
     cost: 1000
   - id: WeaponCrusherHalberd
     cost: 1000
-  - id: WeaponSniperMosin
-    cost: 5000
-  - id: WeaponPistolForged
-    cost: 5000
-  - id: WeaponRevolverForged
-    cost: 5500
-  - id: WeaponShotgunForged
+  - id: WeaponProtoKineticPistol
     cost: 6000
-  - id: WeaponSubMachineGunForged
+  - id: WeaponProtoKineticRepeater
     cost: 7000
-  - id: WeaponSniperForged
-    cost: 9000
+  - id: WeaponProtoKineticShotgun
+    cost: 8000
   - id: LavalandJaunter # Ported from goob (?)
     cost: 2500
   # End Euphoria additions

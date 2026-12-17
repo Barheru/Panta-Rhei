@@ -1,0 +1,57 @@
+﻿- type: entity
+  name: glacite proto-kinetic pistol
+  id: WeaponProtoKineticPistolGlacite
+  parent: [ WeaponProtoKineticPistol ] # reuse base pka pistol
+  description: Fires low-damage glacite kinetic bolts, has a higher mod capacity, this one appears to be infused with Glacite.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Objects/Weapons/Guns/glaicite_pka_pistol.rsi
+    layers:
+    - state: icon
+  - type: Clothing
+    sprite: _Euphoria/Objects/Weapons/Guns/glaicite_pka_pistol.rsi
+  - type: BasicEntityAmmoProvider
+    proto: BulletKineticGlacite
+  - type: Item
+    sprite: _Euphoria/Objects/Weapons/Guns/glaicite_pka_pistol.rsi
+    size: Small
+    shape:
+    - 0,0,1,0
+    - 0,1,0,1
+  - type: UpgradeableGunCost # DeltaV
+    maxCost: 125 # upgraded compared to base version
+  - type: Construction
+    graph: ProtoKineticPistolGlacite
+    node: glacitepkapistol
+  - type: Tag
+    tags:
+    - UpgradedPKAPistol # do let a crafting loop happen
+
+- type: entity
+  name: magmite proto-kinetic pistol
+  id: WeaponProtoKineticPistolMagmite
+  parent: [ WeaponProtoKineticPistol ] # reuse base pka pistol
+  description: Fires low-damage magmite kinetic bolts, has a higher mod capacity, this one appears to be infused with Magmite.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Objects/Weapons/Guns/magmite_pka_pistol.rsi
+    layers:
+    - state: icon
+  - type: Clothing
+    sprite: _Euphoria/Objects/Weapons/Guns/magmite_pka_pistol.rsi
+  - type: BasicEntityAmmoProvider
+    proto: BulletKineticMagmite
+  - type: Item
+    sprite: _Euphoria/Objects/Weapons/Guns/magmite_pka_pistol.rsi
+    size: Small
+    shape:
+    - 0,0,1,0
+    - 0,1,0,1
+  - type: UpgradeableGunCost # DeltaV
+    maxCost: 125 # upgraded compared to base version
+  - type: Construction
+    graph: ProtoKineticPistolMagmite
+    node: magmitepkapistol
+  - type: Tag
+    tags:
+    - UpgradedPKAPistol # do let a crafting loop happen

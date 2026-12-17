@@ -30,6 +30,12 @@
   id: UpgradeableCrusher # a tag for all crushers that can be upgraded
 
 - type: Tag
+  id: UpgradeablePKAPistol # a tag for pka pistols that can be upgraded
+
+- type: Tag
+  id: UpgradedPKAPistol # a tag for pka pistols that have been upgraded
+
+- type: Tag
   id: SwordFish # Swordfih
 
 - type: Tag

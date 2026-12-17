@@ -23,7 +23,8 @@ public sealed class GunUpgradeRangeSystem : EntitySystem
             if (!TryComp<TimedDespawnComponent>(uid, out var despawn))
                 continue;
 
-            despawn.Lifetime *= ent.Comp.Coefficient;
+            // Euphroia - removed to be handled in GunSystem since this would not apply the lifetime increase to our extra projectiles from the shotgun
+            //despawn.Lifetime *= ent.Comp.Coefficient;
             // Euphoria changes end
         }
     }

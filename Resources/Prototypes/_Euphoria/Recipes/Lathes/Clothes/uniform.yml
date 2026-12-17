@@ -15,6 +15,14 @@
   parent: BaseJumpsuitRecipe
   id: ClothingUniformLustroEcclesia
   result: ClothingUniformLustroEcclesia
+- type: latheRecipe
+  parent: BaseJumpsuitRecipe
+  id: ClothingUniformJumpskirtCaptainFormal
+  result: ClothingUniformJumpskirtCaptainFormal
+- type: latheRecipe
+  parent: BaseJumpsuitRecipe
+  id: ClothingUniformJumpsuitCaptainFormal
+  result: ClothingUniformJumpsuitCaptainFormal
 
 # misc. - long skirts.
 - type: latheRecipe

@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "icon, inhand-right, inhand-left taken from Yogstation13 commit: https://github.com/yogstation13/Yogstation/commit/6927a8dc429af8b396dc8f256c3b16e14621d8a8, equipped-BELT and equipped-SUITSTORAGE made by ratyyy(github), equipped-BELT.png, equipped-SUITSTORAGE.png modified by mironium_adt | Edited by PuroSlavKing (Github), equipped-BELT.png, equipped-SUITSTORAGE.png edited by Dunrab (Github/Discord)",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "equipped-BELT",
+      "directions": 4
+    },
+    {
+      "name": "equipped-SUITSTORAGE",
+      "directions": 4
+    }
+  ]
+}

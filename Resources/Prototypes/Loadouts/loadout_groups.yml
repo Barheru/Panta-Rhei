@@ -173,6 +173,8 @@
   - CaptainJumpskirt
   - CaptainFormalSuit
   - CaptainFormalSkirt
+  - CaptainJumpsuitFormal
+  - CaptainJumpskirtFormal
   - CaptainLongJumpskirt # Euph
 
 - type: loadoutGroup

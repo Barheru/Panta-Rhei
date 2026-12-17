@@ -658,6 +658,7 @@
   - type: StartingMindRole
     mindRole: "MindRoleSiliconBrain"
     silent: true
+  - type: ShowJobIcons # Euphroia - let borgs see job icons
 
 - type: entity
   id: PlayerBorgSyndicateAssaultBattery
