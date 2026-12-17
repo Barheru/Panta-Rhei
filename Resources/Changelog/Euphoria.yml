@@ -7594,3 +7594,9 @@ Entries:
         reduced.
   id: 937
   time: '2026-12-12T02:58:29.0000000+00:00'
+- author: sprkl
+  changes:
+    - type: Fix
+      message: Sample Collectors will not roll antag roles.
+  id: 938
+  time: '2026-12-17T12:39:01.0000000+00:00'
