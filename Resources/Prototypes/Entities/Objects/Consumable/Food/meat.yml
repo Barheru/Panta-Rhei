@@ -635,7 +635,7 @@
         color: "#333333"
 
 - type: entity
-  parent: FoodMeatBase
+  parent: FoodMeatRawBase # Euphoria - updated from "FoodMeatBase" in order to give meatwheat clumps the tags + perishability
   id: FoodMeatWheat
   name: meatwheat clump
   description: This doesn't look like meat, but your standards aren't that high to begin with.
